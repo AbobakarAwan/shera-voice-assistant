@@ -1,0 +1,6 @@
+ollama
+pywhatkit
+SpeechRecognition
+pyaudio
+edge-tts
+pygame

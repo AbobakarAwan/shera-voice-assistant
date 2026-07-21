@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+reply_*.mp3
+reply.mp3
+.env
